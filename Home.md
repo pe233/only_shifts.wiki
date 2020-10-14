@@ -5,7 +5,7 @@ This project has the purpose of creating an application that allows managers to 
 Some key features would be:
 
 - Managers to be able to  create schedules with all open shifts.
-- Weekly Schedule Board to be posted and available to all employees once a week.
+- Weekly Schedule Board to be posted and available to all employees once a week. (Later bi-weekly)
 - Create a reusable shift template.
 - Based on the job position to allow the proper number of employees to be scheduled correctly for each shift so as to avoid over or understaffed crew. 
 > Example: 
