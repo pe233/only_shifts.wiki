@@ -1,8 +1,8 @@
 # Only Shifts
 
-This project has the purpose of creating an application that allows managers to manage and create schedules.
+This project has the purpose of creating an application that allows managers to manage and create schedules. Differently of other applications this would be focused only on the scheduling side of it, and not touch in any sale points, clock-in hours or employee's payments. 
 
-Some needed features would be:
+Some key features would be:
 
 - Managers to be able to  create schedules with all open shifts.
 - Weekly Schedule Board to be posted and available to all employees once a week.
